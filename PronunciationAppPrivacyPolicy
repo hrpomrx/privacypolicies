@@ -1,0 +1,47 @@
+# Privacy Policy — PronounciationApp
+
+*Last updated: February 18, 2026*
+
+## Overview
+
+PronounciatonApp does not collect, store, transmit, or share any personal information. This policy explains what the app does and does not do with the device features it uses.
+
+## Information We Do Not Collect
+
+- No account or login required
+- No personal data of any kind is collected
+- No usage analytics or crash reporting
+- No advertising identifiers
+- No location data
+- No contacts or address book access
+
+## Device Features Used
+
+### Camera
+The camera is used to capture images of text so the app can extract and display phonetic pronunciations. Captured images are processed entirely on your device and are never saved, uploaded, or transmitted anywhere.
+
+### Microphone & Speech Recognition
+The microphone is used to capture your voice when you choose to practice pronunciation. Speech is processed on your device using Apple's on-device speech recognition. No audio is recorded, saved, or sent to any server.
+
+### Text-to-Speech
+Text-to-speech playback is handled entirely on your device using Apple's built-in speech synthesis. No text is transmitted externally.
+
+## Data Storage
+
+The only data stored on your device is your preference for the stress highlight color, saved locally in the app's private storage using iOS standard mechanisms. This preference never leaves your device.
+
+## Third-Party Services
+
+PronounciationApp does not use any third-party analytics, advertising, or tracking services.
+
+## Children's Privacy
+
+PronounciatonApp does not collect any information from anyone, including children under 13.
+
+## Changes to This Policy
+
+If this policy changes, the updated version will be posted at the same URL with a revised date. Any changes will only ever reflect a "no collection" stance — this app is not built to collect data.
+
+## Contact
+
+If you have questions about this privacy policy, contact: contact@grahaminvestor.com
